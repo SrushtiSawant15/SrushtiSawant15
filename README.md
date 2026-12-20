@@ -1,15 +1,13 @@
 <h1 align="center">Hello! 👋 I'm Srushti Sawant</h1>
 <h3 align="center">Passionate Full Stack Developer</h3>
 
-<p align="left">
-I hold a Bachelor's degree in Computer Engineering from Rizvi College of Engineering (RCOE), Mumbai.
-</p>
-
 <img align="right" alt="coding" width="400" src="https://mir-s3-cdn-cf.behance.net/project_modules/disp/601014116770475.6068beff4640a.gif">
 
 - 🔭 Currently working at **Tata Consultancy Services (TCS)**
 
 - 🌱 Currently working with and learning **Java, Spring Boot, JDBC, JUnit testing, SQL, Maven, HTML, CSS, JavaScript, Postman, and Scrum Methodology**
+
+- 🎓 I hold a Bachelor's degree in Computer Engineering from Rizvi College of Engineering (RCOE), Mumbai.
 
 - 🤝 Looking to collaborate on **Full Stack Development Projects**
 
